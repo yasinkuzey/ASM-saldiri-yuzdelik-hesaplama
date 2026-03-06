@@ -1,0 +1,32 @@
+# Java
+*.class
+*.jar
+target/
+
+# Node
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & Build artifacts
+*.log
+backend_logs.txt
+build_output.txt

@@ -1,0 +1,6 @@
+redis==5.0.4
+requests==2.32.3
+cryptography==42.0.8
+python-nmap==0.7.1
+dnspython==2.6.1
+neo4j==5.18.0
